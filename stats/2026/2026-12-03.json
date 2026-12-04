@@ -1,0 +1,874 @@
+{
+ "window_end": "2026-12-04T09:41:33Z",
+ "totals": {
+  "ai": 0,
+  "attacks": 1232430,
+  "countries": 101,
+  "detections": 2485,
+  "exploit": 2435,
+  "login": 1212899,
+  "networks": 686,
+  "proxy": 7171,
+  "secrets": 9925,
+  "sources": 3396
+ },
+ "attack_types": [
+  {
+   "id": "vnc-login",
+   "name": "VNC password guessing",
+   "category": "login",
+   "cve": null,
+   "attacks": 622826,
+   "sources": 138
+  },
+  {
+   "id": "ssh-login",
+   "name": "SSH password guessing",
+   "category": "login",
+   "cve": null,
+   "attacks": 322430,
+   "sources": 1823
+  },
+  {
+   "id": "mail-login",
+   "name": "Mail server password guessing",
+   "category": "login",
+   "cve": null,
+   "attacks": 240530,
+   "sources": 14
+  },
+  {
+   "id": "telnet-login",
+   "name": "Telnet password guessing",
+   "category": "login",
+   "cve": null,
+   "attacks": 21548,
+   "sources": 129
+  },
+  {
+   "id": "open-proxy",
+   "name": "Open proxy check",
+   "category": "proxy",
+   "cve": null,
+   "attacks": 7171,
+   "sources": 470
+  },
+  {
+   "id": "dotenv",
+   "name": "Environment file (.env)",
+   "category": "secrets",
+   "cve": null,
+   "attacks": 6102,
+   "sources": 9
+  },
+  {
+   "id": "postgres-login",
+   "name": "PostgreSQL password guessing",
+   "category": "login",
+   "cve": null,
+   "attacks": 4488,
+   "sources": 7
+  },
+  {
+   "id": "phpinfo",
+   "name": "PHP info page",
+   "category": "secrets",
+   "cve": null,
+   "attacks": 2173,
+   "sources": 504
+  },
+  {
+   "id": "dropper",
+   "name": "Malware download and run command",
+   "category": "exploit",
+   "cve": null,
+   "attacks": 1855,
+   "sources": 31
+  },
+  {
+   "id": "config-json",
+   "name": "Application config.json",
+   "category": "secrets",
+   "cve": null,
+   "attacks": 1099,
+   "sources": 51
+  },
+  {
+   "id": "ftp-login",
+   "name": "FTP password guessing",
+   "category": "login",
+   "cve": null,
+   "attacks": 945,
+   "sources": 26
+  },
+  {
+   "id": "apache-status",
+   "name": "Apache server status",
+   "category": "secrets",
+   "cve": null,
+   "attacks": 403,
+   "sources": 4
+  },
+  {
+   "id": "adb",
+   "name": "Open Android Debug Bridge",
+   "category": "exploit",
+   "cve": null,
+   "attacks": 273,
+   "sources": 59
+  },
+  {
+   "id": "phpunit",
+   "name": "PHPUnit eval-stdin.php",
+   "category": "exploit",
+   "cve": "CVE-2017-9841",
+   "attacks": 123,
+   "sources": 4
+  },
+  {
+   "id": "dlink-hnap",
+   "name": "D-Link HNAP command injection",
+   "category": "exploit",
+   "cve": "CVE-2015-2051",
+   "attacks": 98,
+   "sources": 66
+  },
+  {
+   "id": "http-basic",
+   "name": "HTTP Basic password guessing",
+   "category": "login",
+   "cve": null,
+   "attacks": 69,
+   "sources": 31
+  },
+  {
+   "id": "redis-login",
+   "name": "Redis password guessing",
+   "category": "login",
+   "cve": null,
+   "attacks": 60,
+   "sources": 2
+  },
+  {
+   "id": "compose-file",
+   "name": "Docker Compose file",
+   "category": "secrets",
+   "cve": null,
+   "attacks": 49,
+   "sources": 4
+  },
+  {
+   "id": "wp-config",
+   "name": "WordPress configuration",
+   "category": "secrets",
+   "cve": null,
+   "attacks": 45,
+   "sources": 2
+  },
+  {
+   "id": "git",
+   "name": "Exposed Git repository",
+   "category": "secrets",
+   "cve": null,
+   "attacks": 43,
+   "sources": 31
+  },
+  {
+   "id": "gpon-router",
+   "name": "GPON router authentication bypass",
+   "category": "exploit",
+   "cve": "CVE-2018-10561",
+   "attacks": 20,
+   "sources": 13
+  },
+  {
+   "id": "boa-router",
+   "name": "Boa router admin login",
+   "category": "exploit",
+   "cve": null,
+   "attacks": 19,
+   "sources": 17
+  },
+  {
+   "id": "proxyshell",
+   "name": "Exchange Autodiscover (ProxyShell)",
+   "category": "exploit",
+   "cve": "CVE-2021-34473",
+   "attacks": 19,
+   "sources": 19
+  },
+  {
+   "id": "apache-traversal",
+   "name": "Apache HTTP Server path traversal",
+   "category": "exploit",
+   "cve": "CVE-2021-41773",
+   "attacks": 13,
+   "sources": 8
+  },
+  {
+   "id": "thinkphp",
+   "name": "ThinkPHP remote code execution",
+   "category": "exploit",
+   "cve": "CVE-2018-20062",
+   "attacks": 6,
+   "sources": 3
+  }
+ ],
+ "ports": [
+  {
+   "port": 5900,
+   "attacks": 622826,
+   "sources": 138
+  },
+  {
+   "port": 25,
+   "attacks": 240529,
+   "sources": 13
+  },
+  {
+   "port": 2222,
+   "attacks": 167889,
+   "sources": 901
+  },
+  {
+   "port": 22,
+   "attacks": 154570,
+   "sources": 944
+  },
+  {
+   "port": 23,
+   "attacks": 18764,
+   "sources": 130
+  },
+  {
+   "port": 5432,
+   "attacks": 3346,
+   "sources": 18
+  },
+  {
+   "port": 2323,
+   "attacks": 2797,
+   "sources": 12
+  },
+  {
+   "port": 52869,
+   "attacks": 1778,
+   "sources": 9
+  },
+  {
+   "port": 8500,
+   "attacks": 1470,
+   "sources": 1
+  },
+  {
+   "port": 80,
+   "attacks": 1128,
+   "sources": 82
+  },
+  {
+   "port": 443,
+   "attacks": 1084,
+   "sources": 64
+  },
+  {
+   "port": 5433,
+   "attacks": 1055,
+   "sources": 1
+  },
+  {
+   "port": 21,
+   "attacks": 945,
+   "sources": 26
+  },
+  {
+   "port": 3128,
+   "attacks": 889,
+   "sources": 44
+  },
+  {
+   "port": 1080,
+   "attacks": 680,
+   "sources": 40
+  },
+  {
+   "port": 8070,
+   "attacks": 588,
+   "sources": 1
+  },
+  {
+   "port": 9200,
+   "attacks": 367,
+   "sources": 47
+  },
+  {
+   "port": 90,
+   "attacks": 334,
+   "sources": 27
+  },
+  {
+   "port": 9999,
+   "attacks": 316,
+   "sources": 9
+  },
+  {
+   "port": 5555,
+   "attacks": 311,
+   "sources": 63
+  },
+  {
+   "port": 5000,
+   "attacks": 309,
+   "sources": 6
+  },
+  {
+   "port": 9000,
+   "attacks": 307,
+   "sources": 10
+  },
+  {
+   "port": 9201,
+   "attacks": 296,
+   "sources": 3
+  },
+  {
+   "port": 444,
+   "attacks": 294,
+   "sources": 1
+  },
+  {
+   "port": 3333,
+   "attacks": 294,
+   "sources": 1
+  }
+ ],
+ "countries": [
+  {
+   "country": "FR",
+   "attacks": 318358,
+   "sources": 23
+  },
+  {
+   "country": "US",
+   "attacks": 201417,
+   "sources": 1351
+  },
+  {
+   "country": null,
+   "attacks": 169264,
+   "sources": 422
+  },
+  {
+   "country": "IR",
+   "attacks": 152735,
+   "sources": 27
+  },
+  {
+   "country": "CN",
+   "attacks": 96852,
+   "sources": 335
+  },
+  {
+   "country": "SG",
+   "attacks": 50703,
+   "sources": 75
+  },
+  {
+   "country": "BG",
+   "attacks": 39805,
+   "sources": 33
+  },
+  {
+   "country": "DE",
+   "attacks": 31951,
+   "sources": 30
+  },
+  {
+   "country": "ZA",
+   "attacks": 20133,
+   "sources": 5
+  },
+  {
+   "country": "CM",
+   "attacks": 14103,
+   "sources": 2
+  },
+  {
+   "country": "CA",
+   "attacks": 13148,
+   "sources": 12
+  },
+  {
+   "country": "KR",
+   "attacks": 13117,
+   "sources": 137
+  },
+  {
+   "country": "SE",
+   "attacks": 12058,
+   "sources": 22
+  },
+  {
+   "country": "IN",
+   "attacks": 11056,
+   "sources": 67
+  },
+  {
+   "country": "UA",
+   "attacks": 10174,
+   "sources": 14
+  },
+  {
+   "country": "ES",
+   "attacks": 8970,
+   "sources": 13
+  },
+  {
+   "country": "HK",
+   "attacks": 6819,
+   "sources": 106
+  },
+  {
+   "country": "IT",
+   "attacks": 6553,
+   "sources": 27
+  },
+  {
+   "country": "RO",
+   "attacks": 6300,
+   "sources": 27
+  },
+  {
+   "country": "SC",
+   "attacks": 4952,
+   "sources": 20
+  },
+  {
+   "country": "CO",
+   "attacks": 4799,
+   "sources": 4
+  },
+  {
+   "country": "TW",
+   "attacks": 4338,
+   "sources": 37
+  },
+  {
+   "country": "EG",
+   "attacks": 4171,
+   "sources": 7
+  },
+  {
+   "country": "BD",
+   "attacks": 3946,
+   "sources": 13
+  },
+  {
+   "country": "RU",
+   "attacks": 3659,
+   "sources": 73
+  }
+ ],
+ "networks": [
+  {
+   "asn": 16276,
+   "name": "OVH - OVH SAS, FR",
+   "country": "FR",
+   "attacks": 331438,
+   "sources": 15
+  },
+  {
+   "asn": null,
+   "name": null,
+   "country": null,
+   "attacks": 169264,
+   "sources": 422
+  },
+  {
+   "asn": 209425,
+   "name": "KOI-AS - KOI CLOUD SERVICES (Pty) Ltd, ZA",
+   "country": "IR",
+   "attacks": 118346,
+   "sources": 4
+  },
+  {
+   "asn": 398019,
+   "name": "DYNU - Dynu Systems Incorporated, US",
+   "country": "US",
+   "attacks": 96018,
+   "sources": 15
+  },
+  {
+   "asn": 37963,
+   "name": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN",
+   "country": "CN",
+   "attacks": 90579,
+   "sources": 48
+  },
+  {
+   "asn": 14061,
+   "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC, US",
+   "country": "US",
+   "attacks": 56467,
+   "sources": 95
+  },
+  {
+   "asn": 198364,
+   "name": "BANATSYNC-SRL - BANATSYNC SRL, RO",
+   "country": "BG",
+   "attacks": 51714,
+   "sources": 58
+  },
+  {
+   "asn": 215930,
+   "name": "COD - CIPHER OPERATIONS DOO BEOGRAD - NOVI BEOGRAD, RS",
+   "country": "IR",
+   "attacks": 34337,
+   "sources": 4
+  },
+  {
+   "asn": 21499,
+   "name": "GODADDY-SXB - Host Europe GmbH, DE",
+   "country": "DE",
+   "attacks": 21365,
+   "sources": 1
+  },
+  {
+   "asn": 45102,
+   "name": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN",
+   "country": "US",
+   "attacks": 20949,
+   "sources": 18
+  },
+  {
+   "asn": 136175,
+   "name": "SERVERHOSH-AS-AP - Serverhosh Internet Service, NL",
+   "country": "ZA",
+   "attacks": 20129,
+   "sources": 1
+  },
+  {
+   "asn": 48090,
+   "name": "DMZHOST - TECHOFF SRV LIMITED, GB",
+   "country": "BG",
+   "attacks": 18676,
+   "sources": 9
+  },
+  {
+   "asn": 45090,
+   "name": "TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN",
+   "country": "CN",
+   "attacks": 15688,
+   "sources": 51
+  },
+  {
+   "asn": 15964,
+   "name": "CAMTEL - CAMTEL, CM",
+   "country": "CM",
+   "attacks": 14071,
+   "sources": 1
+  },
+  {
+   "asn": 51167,
+   "name": "CONTABO - Contabo GmbH, DE",
+   "country": "DE",
+   "attacks": 12466,
+   "sources": 7
+  },
+  {
+   "asn": 132203,
+   "name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN",
+   "country": "SG",
+   "attacks": 10523,
+   "sources": 26
+  },
+  {
+   "asn": 3786,
+   "name": "LGDACOM-KR - LG DACOM Corporation, KR",
+   "country": "KR",
+   "attacks": 10126,
+   "sources": 13
+  },
+  {
+   "asn": 42237,
+   "name": "w1n - Anastasiia Hein, UA",
+   "country": "UA",
+   "attacks": 10105,
+   "sources": 1
+  },
+  {
+   "asn": 205836,
+   "name": "azurita - DITT REDMOVIL SL, ES",
+   "country": "ES",
+   "attacks": 8951,
+   "sources": 1
+  },
+  {
+   "asn": 213790,
+   "name": "LimitedNetwork-AS - Limited Network LTD, GB",
+   "country": "DE",
+   "attacks": 6321,
+   "sources": 1
+  },
+  {
+   "asn": 47890,
+   "name": "UNMANAGED-DEDICATED-SERVERS - UNMANAGED LTD, GB",
+   "country": "RO",
+   "attacks": 6274,
+   "sources": 17
+  },
+  {
+   "asn": 135377,
+   "name": "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK",
+   "country": "HK",
+   "attacks": 5632,
+   "sources": 65
+  },
+  {
+   "asn": 12874,
+   "name": "FASTWEB - Fastweb SpA, IT",
+   "country": "IT",
+   "attacks": 5597,
+   "sources": 1
+  },
+  {
+   "asn": 7195,
+   "name": "AS7195 - EDGEUNO S.A.S, CO",
+   "country": "CO",
+   "attacks": 4796,
+   "sources": 1
+  },
+  {
+   "asn": 215925,
+   "name": "VPSVAULTHOST - VPSVAULT.HOST LTD, GB",
+   "country": "SC",
+   "attacks": 4730,
+   "sources": 7
+  }
+ ],
+ "tools": [
+  {
+   "tool": "Go SSH client",
+   "user_agent": "SSH-2.0-Go",
+   "attacks": 285597,
+   "sources": 1202
+  },
+  {
+   "tool": "libssh",
+   "user_agent": "SSH-2.0-libssh_0.11.1",
+   "attacks": 15470,
+   "sources": 605
+  },
+  {
+   "tool": "Go HTTP client",
+   "user_agent": "Go-http-client/1.1",
+   "attacks": 2252,
+   "sources": 24
+  },
+  {
+   "tool": "Censys",
+   "user_agent": "Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)",
+   "attacks": 1999,
+   "sources": 502
+  },
+  {
+   "tool": "PuTTY",
+   "user_agent": "SSH-2.0-PuTTY_Release_0.84",
+   "attacks": 1793,
+   "sources": 5
+  },
+  {
+   "tool": "Python aiohttp",
+   "user_agent": "Python/3.13 aiohttp/3.14.5",
+   "attacks": 135,
+   "sources": 1
+  },
+  {
+   "tool": "AsyncSSH",
+   "user_agent": "SSH-2.0-AsyncSSH_2.1.0",
+   "attacks": 64,
+   "sources": 1
+  },
+  {
+   "tool": "Mozi-family bot",
+   "user_agent": "Hello, World",
+   "attacks": 29,
+   "sources": 29
+  },
+  {
+   "tool": "LeakIX",
+   "user_agent": "l9explore/1.2.2",
+   "attacks": 28,
+   "sources": 1
+  },
+  {
+   "tool": "Python Requests",
+   "user_agent": "python-requests/2.32.3",
+   "attacks": 20,
+   "sources": 1
+  },
+  {
+   "tool": "ZGrab",
+   "user_agent": "Mozilla/5.0 zgrab/0.x",
+   "attacks": 19,
+   "sources": 19
+  },
+  {
+   "tool": "curl",
+   "user_agent": "curl/8.5.0",
+   "attacks": 17,
+   "sources": 2
+  }
+ ],
+ "logins": [
+  {
+   "username": "root",
+   "password": "root",
+   "attempts": 851,
+   "sources": 218
+  },
+  {
+   "username": "root",
+   "password": "123456",
+   "attempts": 847,
+   "sources": 151
+  },
+  {
+   "username": "root",
+   "password": "admin",
+   "attempts": 779,
+   "sources": 178
+  },
+  {
+   "username": "root",
+   "password": "1234",
+   "attempts": 761,
+   "sources": 137
+  },
+  {
+   "username": "root",
+   "password": "12345678",
+   "attempts": 748,
+   "sources": 114
+  },
+  {
+   "username": "root",
+   "password": "12345",
+   "attempts": 716,
+   "sources": 120
+  },
+  {
+   "username": "admin",
+   "password": "admin",
+   "attempts": 707,
+   "sources": 210
+  },
+  {
+   "username": "root",
+   "password": "123456789",
+   "attempts": 701,
+   "sources": 107
+  },
+  {
+   "username": "root",
+   "password": "123",
+   "attempts": 630,
+   "sources": 81
+  },
+  {
+   "username": "admin",
+   "password": "1234",
+   "attempts": 574,
+   "sources": 123
+  },
+  {
+   "username": "user",
+   "password": "user",
+   "attempts": 537,
+   "sources": 134
+  },
+  {
+   "username": "admin",
+   "password": "123456",
+   "attempts": 511,
+   "sources": 97
+  },
+  {
+   "username": "root",
+   "password": "system",
+   "attempts": 493,
+   "sources": 71
+  },
+  {
+   "username": "root",
+   "password": "1234567",
+   "attempts": 473,
+   "sources": 40
+  },
+  {
+   "username": "admin",
+   "password": "12345",
+   "attempts": 444,
+   "sources": 44
+  },
+  {
+   "username": "root",
+   "password": "vizxv",
+   "attempts": 443,
+   "sources": 38
+  },
+  {
+   "username": "admin",
+   "password": "root",
+   "attempts": 437,
+   "sources": 67
+  },
+  {
+   "username": "admin",
+   "password": "12345678",
+   "attempts": 425,
+   "sources": 32
+  },
+  {
+   "username": "admin",
+   "password": "123",
+   "attempts": 424,
+   "sources": 38
+  },
+  {
+   "username": "root",
+   "password": "xc3511",
+   "attempts": 417,
+   "sources": 43
+  },
+  {
+   "username": "root",
+   "password": "oelinux123",
+   "attempts": 417,
+   "sources": 45
+  },
+  {
+   "username": "admin",
+   "password": "123456789",
+   "attempts": 415,
+   "sources": 38
+  },
+  {
+   "username": "telecomadmin",
+   "password": "admintelecom",
+   "attempts": 413,
+   "sources": 45
+  },
+  {
+   "username": "root",
+   "password": "7ujMko0admin",
+   "attempts": 413,
+   "sources": 39
+  },
+  {
+   "username": "root",
+   "password": "password",
+   "attempts": 380,
+   "sources": 133
+  }
+ ]
+}
